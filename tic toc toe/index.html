@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tic Tac Toe Game</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <div class="header">
+
+        <h1>🎮 Tic Tac Toe</h1>
+
+        <p>SkillCraft Technology Internship Project</p>
+
+    </div>
+
+    <!-- Theme Button -->
+
+    <div class="top-controls">
+
+        <button id="themeBtn">
+            🌙 Dark Mode
+        </button>
+
+    </div>
+
+    <!-- Mode Selection -->
+
+    <div class="mode-box">
+
+        <h2>Select Game Mode</h2>
+
+        <button id="pvpBtn">
+            👥 Player vs Player
+        </button>
+
+        <button id="cpuBtn">
+            🤖 Player vs Computer
+        </button>
+
+    </div>
+
+    <!-- Status -->
+
+    <div class="status-box">
+
+        <h2 id="status">
+            Player X Turn
+        </h2>
+
+    </div>
+
+    <!-- Game Board -->
+
+    <div class="board" id="board">
+
+        <div class="cell" data-index="0"></div>
+        <div class="cell" data-index="1"></div>
+        <div class="cell" data-index="2"></div>
+
+        <div class="cell" data-index="3"></div>
+        <div class="cell" data-index="4"></div>
+        <div class="cell" data-index="5"></div>
+
+        <div class="cell" data-index="6"></div>
+        <div class="cell" data-index="7"></div>
+        <div class="cell" data-index="8"></div>
+
+    </div>
+
+    <!-- Buttons -->
+
+    <div class="buttons">
+
+        <button id="restartBtn">
+            🔄 Restart Match
+        </button>
+
+        <button id="newGameBtn">
+            🆕 New Game
+        </button>
+
+        <button id="resetScoreBtn">
+            🗑 Reset Score
+        </button>
+
+    </div>
+
+    <!-- Scoreboard -->
+
+    <div class="scoreboard">
+
+        <div class="card">
+
+            <h3>❌ Player X</h3>
+
+            <h1 id="scoreX">0</h1>
+
+        </div>
+
+        <div class="card">
+
+            <h3>⭕ Player O</h3>
+
+            <h1 id="scoreO">0</h1>
+
+        </div>
+
+        <div class="card">
+
+            <h3>🤝 Draws</h3>
+
+            <h1 id="drawScore">0</h1>
+
+        </div>
+
+    </div>
+
+    <!-- Match Statistics -->
+
+    <div class="statistics">
+
+        <h2>📊 Statistics</h2>
+
+        <p>Total Matches :
+            <span id="matches">
+                0
+            </span>
+        </p>
+
+        <p>Total Moves :
+            <span id="moves">
+                0
+            </span>
+        </p>
+
+        <p>Current Mode :
+            <span id="modeName">
+                Player vs Player
+            </span>
+        </p>
+
+    </div>
+
+    <!-- Match History -->
+
+    <div class="history">
+
+        <h2>📝 Match History</h2>
+
+        <ul id="historyList">
+
+        </ul>
+
+    </div>
+
+</div>
+
+<!-- Sounds -->
+
+<audio id="clickSound">
+    <source src="click.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="winSound">
+    <source src="win.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="drawSound">
+    <source src="draw.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Confetti -->
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
